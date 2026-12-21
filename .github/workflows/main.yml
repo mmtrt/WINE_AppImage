@@ -23,7 +23,7 @@ jobs:
   # This workflow contains a single job called "build-stable"
   build-stable:
     # The type of runner that the job will run on
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
@@ -65,7 +65,7 @@ jobs:
   # This workflow contains a single job called "build-devel"
   build-devel:
     # The type of runner that the job will run on
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
@@ -107,7 +107,7 @@ jobs:
   # This workflow contains a single job called "build-staging"
   build-staging:
     # The type of runner that the job will run on
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
@@ -149,7 +149,7 @@ jobs:
   # This workflow contains a single job called "build-proton"
   build-proton:
     # The type of runner that the job will run on
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
@@ -192,7 +192,7 @@ jobs:
   # This workflow contains a single job called "build-proton-exp"
   build-proton-exp:
     # The type of runner that the job will run on
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
